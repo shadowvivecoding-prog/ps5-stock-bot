@@ -10,8 +10,7 @@
       "warned": false
     },
     "amazon_de": {
-      "fails": 3,
-      "last_error": "no se encontró ninguna ficha",
+      "fails": 0,
       "warned": false
     },
     "amazon_fr": {
@@ -19,7 +18,7 @@
       "warned": false
     },
     "carrefour": {
-      "fails": 35,
+      "fails": 36,
       "last_error": "bloqueado en https://www.carrefour.es/gaming/ofertas-gaming/oferta-consolas-playstation-5/cat3391673/c; bloqueado: https://www.carrefour.es/consola-playstation-5-estandar-e-1tb-blanco/VC4A-31794263/p;",
       "warned": true
     },
@@ -44,16 +43,15 @@
       "warned": false
     },
     "pccomponentes": {
-      "fails": 23,
-      "last_error": "sin resultados en https://www.pccomponentes.com/search/?query=sony+playstation+5+consola",
-      "warned": true
+      "fails": 0,
+      "warned": false
     },
     "sony_pc": {
       "fails": 0,
       "warned": false
     }
   },
-  "heartbeat": "2026-11-28",
+  "heartbeat": "2026-12-02",
   "items": {
     "alcampo|https://www.compraonline.alcampo.es/products/consola-ps5-slim-chassis-e-digital-playstation/208253": {
       "available": true,
@@ -67,8 +65,8 @@
       "available": true,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795908085.6197548,
-      "price": 1145.33,
+      "last_seen": 1796172540.3955069,
+      "price": 1149.99,
       "title": "Consola PS5 Chassis E Digital + 2 Dualsense V3 - Version ESPAÑA"
     },
     "aliexpress|https://es.aliexpress.com/item/1005013193991346.html": {
@@ -95,6 +93,14 @@
       "price": 899.99,
       "title": "Consola PS5 Chassis E Digital + 2do Dualsense + GTA VI + Deluxe Charging"
     },
+    "aliexpress|https://es.aliexpress.com/item/1005013733529842.html": {
+      "available": true,
+      "hit": false,
+      "last_alert": 0,
+      "last_seen": 1796172540.3955069,
+      "price": 2000,
+      "title": "Consola PS5 Pro V2 Chassis E + EA Sports FC 26 - 2TB - Digital"
+    },
     "amazon_de|https://www.amazon.de/dp/B0CLT54ZNZ": {
       "available": false,
       "hit": false,
@@ -111,35 +117,43 @@
       "price": null,
       "title": "Sony PlayStation 5 Slim Ultra HD Blu-Ray Disc Drive : Amazon.fr: Jeux vidéo"
     },
+    "amazon_fr|https://www.amazon.fr/dp/B08H98GVK8": {
+      "available": false,
+      "hit": false,
+      "last_alert": 0,
+      "last_seen": 1796172540.3955069,
+      "price": null,
+      "title": "Playstation 5 Digital Konsole (Reconditionné)"
+    },
     "amazon_fr|https://www.amazon.fr/dp/B08LM3KW18": {
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": null,
-      "title": "Console Sony PlayStation 5 Edition Digital : Amazon.fr: Jeux vidéo"
+      "title": "Console Sony PlayStation 5 Edition Digital"
     },
     "amazon_fr|https://www.amazon.fr/dp/B0B5DM6254": {
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": null,
-      "title": "Console Sony PlayStation 5 Edition Digital avec Horizon Forbidden West EU : Amazon.fr: Jeux vidéo"
+      "title": "Console Sony PlayStation 5 Edition Digital avec Horizon Forbidden West EU"
     },
     "amazon_fr|https://www.amazon.fr/dp/B0BKX48NZ9": {
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": null,
-      "title": "PS5 Console standard Sony PlayStation (avec lecteur) inclus 2x manette Dualsense compatibles pour PS5 : Amazon.fr: Jeux vidéo"
+      "title": "PS5 Console standard Sony PlayStation (avec lecteur) inclus 2x manette Dualsense compatibles pour PS5"
     },
     "amazon_fr|https://www.amazon.fr/dp/B0DM8SFRJV": {
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": null,
       "title": "Sony Playstation 5 PRO 2TB Digital, CUH-7021 : Amazon.fr: Jeux vidéo"
     },
@@ -147,7 +161,7 @@
       "available": true,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": 2053.95,
       "title": "Consola Sony PlayStation 5 Pro"
     },
@@ -155,7 +169,7 @@
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": 649.9,
       "title": "Consola PlayStation 5, chasis E, 1TB"
     },
@@ -163,15 +177,23 @@
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": 599.9,
       "title": "Consola PlayStation 5 Digital"
+    },
+    "eci|https://www.elcorteingles.es/videojuegos/A200071568-consola-playstation-5-pro/": {
+      "available": false,
+      "hit": false,
+      "last_alert": 0,
+      "last_seen": 1796172540.3955069,
+      "price": 899.9,
+      "title": "Consola PlayStation 5 Pro"
     },
     "eci|https://www.elcorteingles.es/videojuegos/A200225262-playstation-5-2-mandos-dualsense/": {
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": 699.9,
       "title": "PlayStation 5 + 2 mandos DualSense"
     },
@@ -179,7 +201,7 @@
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": 649.9,
       "title": "PlayStation 5 digital + 2 mandos DualSense"
     },
@@ -187,7 +209,7 @@
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": 749.9,
       "title": "PACK PlayStation 5 + mando inalámbrico + EA Sports FC27"
     },
@@ -195,7 +217,7 @@
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": 704.8,
       "title": "PACK PlayStation 5 + Marvel Lobezno PS5"
     },
@@ -203,8 +225,8 @@
       "available": true,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
-      "price": 1327.17,
+      "last_seen": 1796172540.3955069,
+      "price": 1332.08,
       "title": "Consola SONY INTERACTIVE ENTERTAINMENT PlayStation 5 1000GB Negro"
     },
     "eroski|https://supermercado.eroski.es/es/productdetail/mp103315-consola-sony-ps5-digital-edition--fortnite-flowering-chaos-bundle-825gb-negro/": {
@@ -219,31 +241,31 @@
       "available": true,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
-      "price": 1390.45,
+      "last_seen": 1796172540.3955069,
+      "price": 1427.3,
       "title": "Consola SONY INTERACTIVE ENTERTAINMENT Playstation 5 Slim Digital 825GB Negro"
     },
     "eroski|https://supermercado.eroski.es/es/productdetail/mp96290-consola-sony-interactive-entertainment-playstation-5-digital-edition-825gb-negro/": {
       "available": true,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
-      "price": 1285.46,
+      "last_seen": 1796172540.3955069,
+      "price": 1300.97,
       "title": "Consola SONY INTERACTIVE ENTERTAINMENT PlayStation 5 Digital Edition 825GB Negro"
     },
     "eroski|https://supermercado.eroski.es/es/productdetail/mp98519-consola-sony-interactive-entertainment-playstation-5-pro-2000gb-negro/": {
       "available": true,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
-      "price": 2208.43,
+      "last_seen": 1796172540.3955069,
+      "price": 2200.92,
       "title": "Consola SONY INTERACTIVE ENTERTAINMENT PlayStation 5 Pro 2000GB Negro"
     },
     "hipercor|https://www.hipercor.es/videojuegos/A200069098-consola-playstation-5-chasis-e-1tb/": {
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": 649.9,
       "title": "Consola PlayStation 5, chasis E, 1TB"
     },
@@ -251,7 +273,7 @@
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": 599.9,
       "title": "Consola PlayStation 5 Digital"
     },
@@ -259,7 +281,7 @@
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": 699.9,
       "title": "PlayStation 5 + 2 mandos DualSense"
     },
@@ -267,7 +289,7 @@
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": 649.9,
       "title": "PlayStation 5 digital + 2 mandos DualSense"
     },
@@ -275,7 +297,7 @@
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": 689.8,
       "title": "PACK Consola PlayStation 5 + Saros"
     },
@@ -299,8 +321,8 @@
       "available": true,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
-      "price": 1358.24,
+      "last_seen": 1796172540.3955069,
+      "price": 1574.02,
       "title": "Consola PS5 - SONY 1000050120, 825 GB, Bicolor"
     },
     "mediamarkt|https://www.mediamarkt.es/es/product/_consola-ps5-sony-1000050116-825-gb-bicolor-170016284.html": {
@@ -347,8 +369,8 @@
       "available": true,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
-      "price": 1382.54,
+      "last_seen": 1796172540.3955069,
+      "price": 1329.24,
       "title": "Consola PS5 - SONY PlayStation 5 (Chasis E) 1TB, 1 TB, Not available"
     },
     "mediamarkt|https://www.mediamarkt.es/es/product/_consola-sony-ps5-slim-digital-edition-825-gb-ssd-4k-1-mando-chasis-e-blanco-1605666.html": {
@@ -371,8 +393,8 @@
       "available": true,
       "hit": false,
       "last_alert": 1795897287.6308746,
-      "last_seen": 1795909873.9595234,
-      "price": 1285.46,
+      "last_seen": 1796172540.3955069,
+      "price": 1308.22,
       "title": "Consola PS5 - SONY PlayStation 5 Digital Edition, 825 GB, Blanco"
     },
     "pccomponentes|https://www.pccomponentes.com/sony-playstation-5-slim-chasis-e-plus-lobezno-plus-spider-man-2-plus-grand-theft-auto-vi-gta-vi-plus-sony-pulse": {
@@ -387,7 +409,7 @@
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": 649.99,
       "title": "Edición Digital PlayStation®5 825 GB - Pack de dos mandos inalámbricos DualSense®"
     },
@@ -395,7 +417,7 @@
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": 499.99,
       "title": "Pack de Consola PlayStation®5 Edición Digital de 825 GB - EA SPORTS FC™ 26"
     },
@@ -403,7 +425,7 @@
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": 349.99,
       "title": "Pack de Consola PlayStation®5 Edición Digital de 825 GB - Fortnite Flowering Chaos"
     },
@@ -411,7 +433,7 @@
       "available": false,
       "hit": false,
       "last_alert": 0,
-      "last_seen": 1795909873.9595234,
+      "last_seen": 1796172540.3955069,
       "price": 649.99,
       "title": "Consola PlayStation®5 Edición Digital 825 GB: paquete de edición limitada Amarillo de Combate de Marvel: Lobezno"
     }
